@@ -1,8 +1,27 @@
 {
-  "version": 13,
-  "last_updated": "2026-11-10",
-  "repository": "makkaX2/DroneFlames-Mods",
+  "version": 14,
+  "last_updated": "2026-12-14",
+  "repository": "noudoski-debug/DroneFlames-Mods",
   "mods": [
+    {
+      "id": "country_admin",
+      "name": "Управление страной",
+      "version": "1.1.0",
+      "author": "@noudoski-debug",
+      "type": "gameplay",
+      "entry": "mod.gd",
+      "archive": "country_admin.dfmod",
+      "icon": "icon.png",
+      "description": "Одиночная игра. После основания столицы нажмите АДМ и задайте пароль. Пополняйте казну и склады, развивайте страну до 4/4 и восстанавливайте гарнизоны.",
+      "tags": [
+        "экономика",
+        "развитие",
+        "админка"
+      ],
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/country_admin/country_admin.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/country_admin/country_admin.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/country_admin/icon.png"
+    },
     {
       "id": "air_arsenal",
       "name": "Авиаподвес КАБ для истребителей",
@@ -11,9 +30,9 @@
       "type": "gameplay",
       "description": "Добавляет истребителям подвес двух управляемых авиабомб КАБ с выбором целей и сбросом в боевом вылете.",
       "archive": "air_arsenal.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/air_arsenal/air_arsenal.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/air_arsenal/air_arsenal.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/air_arsenal/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/air_arsenal/air_arsenal.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/air_arsenal/air_arsenal.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/air_arsenal/icon.png"
     },
     {
       "id": "airborne_assault",
@@ -23,9 +42,9 @@
       "type": "gameplay",
       "description": "Тактическая база армейской авиации (Штаб ВДВ). Высадка спецназа на Ми-8 и сброс БМД-4 на Ил-76. Прямое управление отрядами (ЛКМ/ПКМ), кнопка общего штурма в штабе и автономный ИИ кампании: после взятия города десант лечится, пополняет бойцов и развивает наступление дальше!",
       "archive": "airborne_assault.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/airborne_assault/airborne_assault.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/airborne_assault/airborne_assault.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/airborne_assault/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/airborne_assault/airborne_assault.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/airborne_assault/airborne_assault.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/airborne_assault/icon.png"
     },
     {
       "id": "atgm_cluster",
@@ -35,9 +54,9 @@
       "type": "gameplay",
       "description": "[ФИКС] Тактические кассетные боеприпасы для расчётов ПТРК, интегрированные в доктрину армии в нижней панели. При включении ракета на подлёте к цели разделяется на 6 кумулятивно-осколочных кассетных элементов, накрывающих площадь и скопления бронетехники.",
       "archive": "atgm_cluster.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/atgm_cluster/atgm_cluster.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/atgm_cluster/atgm_cluster.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/atgm_cluster/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/atgm_cluster/atgm_cluster.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/atgm_cluster/atgm_cluster.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/atgm_cluster/icon.png"
     },
     {
       "id": "chernobyl_zone",
@@ -47,9 +66,9 @@
       "type": "map",
       "description": "Постапокалиптический мир ЧАЭС: эпицентр 4-го энергоблока в центре карты, воронки взрывов, радиоактивный Рыжий лес, руины Припяти и богатые залежи урана.",
       "archive": "chernobyl_zone.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/chernobyl_zone/chernobyl_zone.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/chernobyl_zone/chernobyl_zone.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/chernobyl_zone/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/chernobyl_zone/chernobyl_zone.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/chernobyl_zone/chernobyl_zone.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/chernobyl_zone/icon.png"
     },
     {
       "id": "city_expansion",
@@ -59,9 +78,9 @@
       "type": "gameplay",
       "description": "Расширение границ, жилые кварталы и рост населения города с сохраняемыми жителями и вместимостью жилья.",
       "archive": "city_expansion.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/city_expansion/city_expansion.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/city_expansion/city_expansion.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/city_expansion/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/city_expansion/city_expansion.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/city_expansion/city_expansion.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/city_expansion/icon.png"
     },
     {
       "id": "discord_rpc",
@@ -71,9 +90,9 @@
       "type": "utility",
       "description": "Интеграция с Discord: статус матча, название карты и размер мира, режим, города, армии, войны, казна, время игры и тактический профиль игрока.",
       "archive": "discord_rpc.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/discord_rpc/discord_rpc.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/discord_rpc/discord_rpc.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/discord_rpc/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/discord_rpc/discord_rpc.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/discord_rpc/discord_rpc.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/discord_rpc/icon.png"
     },
     {
       "id": "econ_armory",
@@ -83,9 +102,9 @@
       "type": "interface",
       "description": "Единое окно улучшений промышленных объектов и авиации.",
       "archive": "econ_armory.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/econ_armory/econ_armory.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/econ_armory/econ_armory.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/econ_armory/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/econ_armory/econ_armory.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/econ_armory/econ_armory.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/econ_armory/icon.png"
     },
     {
       "id": "fps_ping_overlay",
@@ -95,9 +114,9 @@
       "type": "interface",
       "description": "Компактный оверлей частоты кадров и реального среднего RTT в сетевой партии.",
       "archive": "fps_ping_overlay.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/fps_ping_overlay/fps_ping_overlay.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/fps_ping_overlay/fps_ping_overlay.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/fps_ping_overlay/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/fps_ping_overlay/fps_ping_overlay.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/fps_ping_overlay/fps_ping_overlay.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/fps_ping_overlay/icon.png"
     },
     {
       "id": "iskander_strike",
@@ -107,9 +126,9 @@
       "type": "gameplay",
       "description": "[ФИКС] Оперативно-тактический ракетный комплекс ОТРК «Искандер-М» во вкладке «АРМИЯ» и меню «УДАР». Сверхдальние высокоточные удары: «ФУГАС» с ударной волной и «КАССЕТА» (осколки по площади). Полная автоперезарядка.",
       "archive": "iskander_strike.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/iskander_strike/iskander_strike.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/iskander_strike/iskander_strike.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/iskander_strike/icon.png",
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/iskander_strike/iskander_strike.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/iskander_strike/iskander_strike.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/iskander_strike/icon.png",
       "status": "stable"
     },
     {
@@ -120,9 +139,9 @@
       "type": "gameplay",
       "description": "[ФИКС] Шахтный комплекс МБР во вкладке «АРМИЯ» и кнопка «МБР» в меню «УДАР». Производство термоядерных боеголовок, запуск МБР «Сармат» и разрушительный термоядерный удар в пиксель-арт стиле песочницы.",
       "archive": "nuclear_strike.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/c853a45d1500bf660c1c8cd88881fc59b8ac7565/mods/nuclear_strike/nuclear_strike.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/c853a45d1500bf660c1c8cd88881fc59b8ac7565/mods/nuclear_strike/nuclear_strike.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/nuclear_strike/icon.png",
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/c853a45d1500bf660c1c8cd88881fc59b8ac7565/mods/nuclear_strike/nuclear_strike.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/c853a45d1500bf660c1c8cd88881fc59b8ac7565/mods/nuclear_strike/nuclear_strike.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/nuclear_strike/icon.png",
       "status": "stable"
     },
     {
@@ -133,9 +152,9 @@
       "type": "map",
       "description": "Новый тип карты: бескрайняя песчаная пустыня с плодородными оазисами и богатыми месторождениями ресурсов.",
       "archive": "oasis_map.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/oasis_map/oasis_map.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/oasis_map/oasis_map.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/oasis_map/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/oasis_map/oasis_map.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/oasis_map/oasis_map.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/oasis_map/icon.png"
     },
     {
       "id": "repeat_build",
@@ -145,9 +164,9 @@
       "type": "interface",
       "description": "[СТАБИЛЬНАЯ ВЕРСИЯ] Оставляет выбранную постройку активной после успешного размещения, пока вы не отмените режим клавишей Esc.",
       "archive": "repeat_build.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/repeat_build/repeat_build.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/repeat_build/repeat_build.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/repeat_build/icon.png",
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/repeat_build/repeat_build.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/repeat_build/repeat_build.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/repeat_build/icon.png",
       "status": "stable"
     },
     {
@@ -158,9 +177,9 @@
       "type": "gameplay",
       "description": "Пакет уникального контента: выбор особых исторических сценариев (Холодная война, Раскол державы, Большая коалиция, Гонка вооружений, Санкционная война) и 2 новые карты: «Арктика (Ледниковый период)» и «Вулканы (Огненный архипелаг)».",
       "archive": "scenarios_pack.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/scenarios_pack/scenarios_pack.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/scenarios_pack/scenarios_pack.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/scenarios_pack/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/scenarios_pack/scenarios_pack.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/scenarios_pack/scenarios_pack.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/scenarios_pack/icon.png"
     },
     {
       "id": "shahed_geran",
@@ -170,9 +189,9 @@
       "type": "gameplay",
       "description": "Тяжёлый дальнобойный БПЛА-камикадзе «Герань-2» с полной интеграцией в оригинальный Дронозавод и меню «Пуск дронов». Мощная боевая часть (150 ед. урона), расширенный радиус поражения, характерный пикирующий вой и звук мопеда.",
       "archive": "shahed_geran.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/shahed_geran/shahed_geran.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/shahed_geran/shahed_geran.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/shahed_geran/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/shahed_geran/shahed_geran.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/shahed_geran/shahed_geran.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/shahed_geran/icon.png"
     },
     {
       "id": "tank_factory",
@@ -182,9 +201,9 @@
       "type": "gameplay",
       "description": "Полноценный военно-промышленный завод бронетехники, нативно встроенный во вкладку «АРМИЯ» нижней панели. Позволяет возводить завод на карте, производить танки Т-90М, БМП-3, САУ «Мста-С» и ТОС-1А «Солнцепёк». Полная интеграция с нативными карточками строений и физическими юнитами.",
       "archive": "tank_factory.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/tank_factory/tank_factory.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/tank_factory/tank_factory.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/tank_factory/icon.png"
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/tank_factory/tank_factory.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/tank_factory/tank_factory.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/tank_factory/icon.png"
     },
     {
       "id": "thermo_battery",
@@ -194,9 +213,9 @@
       "type": "gameplay",
       "description": "[ФИКС] Батарея ТОС-1А «Солнцепёк» во вкладке «АРМИЯ» и меню «УДАР». Залп из 24 термобарических ракет. Отображение радиуса огня (90–640 px) как у ПВО и полная автоперезарядка.",
       "archive": "thermo_battery.dfmod",
-      "url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/thermo_battery/thermo_battery.dfmod",
-      "download_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/thermo_battery/thermo_battery.dfmod",
-      "icon_url": "https://raw.githubusercontent.com/makkaX2/DroneFlames-Mods/main/mods/thermo_battery/icon.png",
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/thermo_battery/thermo_battery.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/thermo_battery/thermo_battery.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/thermo_battery/icon.png",
       "status": "stable"
     }
   ]
