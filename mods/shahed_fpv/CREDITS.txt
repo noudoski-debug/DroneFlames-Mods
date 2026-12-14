@@ -1,0 +1,1 @@
+Based on shahed_geran by @good_boy_irl, @tokio_drifter, @CryptoAngelazaz. Original source and effects preserved. Added bounded FPV equipment distribution. FPV gameplay uses the base game implementation.

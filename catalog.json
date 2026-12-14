@@ -1,8 +1,36 @@
 {
-  "version": 15,
+  "version": 16,
   "last_updated": "2026-12-14",
   "repository": "noudoski-debug/DroneFlames-Mods",
   "mods": [
+    {
+      "id": "cis_campaign",
+      "name": "СНГ · Россия или Украина",
+      "version": "1.0.0-beta.1",
+      "author": "@noudoski-debug",
+      "type": "map",
+      "entry": "mod.gd",
+      "icon": "icon.png",
+      "archive": "cis_campaign.dfmod",
+      "description": "Региональная карта 18–90° в.д., 34–73° с.ш. Выбор России или Украины через тип карты. До 15 стран СНГ и соседей. Профили 512/1024, ограничение пополнения ИИ. Сценарий одиночной игры. Бета: в проверке на 512 активны 14 стран, Азербайджан не разместился. Полная Россия не помещается в региональный охват.",
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/cis_campaign/cis_campaign.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/cis_campaign/cis_campaign.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/cis_campaign/icon.png"
+    },
+    {
+      "id": "shahed_fpv",
+      "name": "Герань и FPV · объединённый арсенал",
+      "version": "1.0.0-beta.1",
+      "author": "@noudoski-debug · на основе Shahed Geran сообщества",
+      "type": "gameplay",
+      "entry": "mod.gd",
+      "archive": "shahed_fpv.dfmod",
+      "icon": "icon.png",
+      "description": "Герань в карточке дронозавода и меню пуска. Кнопка FPV включает платное оснащение пехоты штатными FPV-комплектами. Каждые 2 секунды проверяется до 64 бойцов, выдаётся до 8 комплектов. Одиночная игра. Заменяет shahed_geran. Бета: штатная FPV-механика, отдельная проверка в бою на Android ещё требуется.",
+      "url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/shahed_fpv/shahed_fpv.dfmod",
+      "download_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/shahed_fpv/shahed_fpv.dfmod",
+      "icon_url": "https://raw.githubusercontent.com/noudoski-debug/DroneFlames-Mods/main/mods/shahed_fpv/icon.png"
+    },
     {
       "id": "country_admin",
       "name": "✓ Управление страной",

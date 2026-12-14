@@ -1,0 +1,2 @@
+Natural Earth 1:110m admin-0, public domain. https://github.com/nvkelso/natural-earth-vector
+Regional crop and simplified raster. Countries include CIS and neighbouring former Soviet republics. This is a game map, not a current political or frontline map.
